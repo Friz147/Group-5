@@ -1,10 +1,18 @@
 {
   "figmaFileUrl": "",
-  "wordmark": "WRT26",
+  "wordmark": "ViviAttivo",
   "people": [
     {
-      "name": "Name Surname",
-      "email": "name.surname@mail.polimi.it"
+      "name": "Jony Ayjari Escriba",
+      "email": "email@to.add"
+    },
+    {
+      "name": "Maria Benzoni",
+      "email": "email@to.add"
+    },
+    {
+      "name": "Frida Tutone",
+      "email": "email@to.add"
     }
   ]
 }

@@ -7,12 +7,12 @@
         "posters": [
           {
             "title": "Poster 1",
-            "caption": "",
+            "caption": "TO ADD",
             "image": null
           },
           {
             "title": "Poster 2",
-            "caption": "",
+            "caption": "TO ADD",
             "image": null
           }
         ]
@@ -23,8 +23,8 @@
       "value": {
         "heading": "Presentation",
         "media": {
-          "image": null,
-          "alt": "",
+          "image": "/images/media/presentation-cover.jpg",
+          "alt": "Cover of the ViviAttivo presentation",
           "preset": "presentation",
           "caption": ""
         }
@@ -36,9 +36,9 @@
         "heading": "Prototype",
         "media": {
           "image": null,
-          "alt": "",
+          "alt": "Video to add: the final prototype",
           "preset": "embed",
-          "caption": ""
+          "caption": "VIDEO TO ADD · The final prototype, with totem and complete app"
         }
       }
     }

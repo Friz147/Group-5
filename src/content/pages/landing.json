@@ -3,15 +3,15 @@
     {
       "discriminant": "hero",
       "value": {
-        "headline": "Lorem ipsum\ndolor sit amet.",
-        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "headline": "ViviAttivo\na future Insieme",
+        "body": "A smart gym in the park that helps people of every age start moving, keep going and do it together.",
         "showButton": true,
         "buttonLabel": "Explore Process",
         "buttonHref": "/process",
         "background": {
-          "image": null,
-          "alt": "",
-          "focalPoint": "auto"
+          "image": "/images/hero/hero.jpg",
+          "alt": "A person tries the cardboard prototype of the ViviAttivo totem",
+          "focalPoint": "right"
         }
       }
     },
@@ -21,16 +21,16 @@
         "mediaPosition": "right",
         "showTags": true,
         "tags": [
-          "Lorem",
-          "Ipsum",
-          "Dolor sit",
-          "Amet"
+          "Free",
+          "Open air",
+          "For every age",
+          "No phone needed"
         ],
-        "heading": "Lorem ipsum dolor",
-        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "heading": "The park",
+        "body": "The adult equipment faces the playground, so parents can train while their children play. The park stays free and works without a phone: a sign next to each machine shows the exercises by day and by intensity.",
         "media": {
-          "image": null,
-          "alt": "",
+          "image": "/images/media/feature-park.jpg",
+          "alt": "The Combi 4 street workout structure used in the park",
           "preset": "feature",
           "caption": ""
         }
@@ -42,11 +42,11 @@
         "mediaPosition": "left",
         "showTags": false,
         "tags": [],
-        "heading": "Dolor sit amet",
-        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "heading": "The totem",
+        "body": "At the entrance, the totem asks passers-by a question and shows a QR code for the app. Its camera runs a short test of balance, strength and mobility, called Fitness Age. The result reaches the phone through a four-digit code.",
         "media": {
-          "image": null,
-          "alt": "",
+          "image": "/images/media/feature-totem.jpg",
+          "alt": "Two totem screens: a question for passers-by and the four-digit code",
           "preset": "feature",
           "caption": ""
         }
@@ -58,11 +58,11 @@
         "mediaPosition": "right",
         "showTags": false,
         "tags": [],
-        "heading": "Consectetur adipiscing",
-        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "heading": "The app",
+        "body": "The Fitness Age result becomes a five-minute base routine to try the park. Later, people build a routine that fits the time they have, and the phone guides them from one machine to the next.",
         "media": {
-          "image": null,
-          "alt": "",
+          "image": "/images/media/feature-app.jpg",
+          "alt": "Three app screens: Home, Fitness Age result and base routine",
           "preset": "feature",
           "caption": ""
         }
@@ -71,48 +71,48 @@
     {
       "discriminant": "summaryCardsSection",
       "value": {
-        "heading": "Lorem ipsum",
+        "heading": "Designed around Francesca, 42, and her son Theo",
         "cards": [
           {
             "badge": "01",
-            "title": "Lorem ipsum",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "Little time",
+            "body": "Lack of time stops people from starting and from keeping going. The app shapes a short routine around the time Francesca has.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/routine-time.jpg",
+              "alt": "A five-minute base routine in the app",
               "preset": "square",
               "caption": ""
             }
           },
           {
             "badge": "02",
-            "title": "Dolor sit amet",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "Theo beside her",
+            "body": "The gym faces the playground, so she can train without losing sight of Theo.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/francesca-theo.jpg",
+              "alt": "Illustration of Francesca running with her son Theo",
               "preset": "square",
               "caption": ""
             }
           },
           {
             "badge": "03",
-            "title": "Consectetur",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "First approach",
+            "body": "She has never used an outdoor gym. The totem greets her and shows her how it works.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/totem-question.jpg",
+              "alt": "The totem asks: no time? We help you",
               "preset": "square",
               "caption": ""
             }
           },
           {
             "badge": "04",
-            "title": "Adipiscing elit",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "Doing it together",
+            "body": "The people around us decide how safe and welcome we feel. Shared maps, stories and events bring people back to the park.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/map-story.jpg",
+              "alt": "The map of stages and the Monte Barro story in the app",
               "preset": "square",
               "caption": ""
             }
@@ -123,9 +123,9 @@
     {
       "discriminant": "wideCta",
       "value": {
-        "heading": "Lorem ipsum dolor sit amet.",
+        "heading": "See how we got here.",
         "showBody": true,
-        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "body": "From the first scenarios to the test with a possible real user.",
         "buttonLabel": "Explore Process",
         "buttonHref": "/process"
       }

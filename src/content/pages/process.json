@@ -3,64 +3,64 @@
     {
       "discriminant": "scenariosSection",
       "value": {
-        "heading": "Lorem ipsum dolor",
+        "heading": "Two ways in: time to stop today, or no time today",
         "rows": [
           {
-            "title": "Lorem ipsum sit amet",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "She discovers the totem",
+            "body": "Francesca walks Theo home from school through the park every day. She stops at the totem, watches the screens scroll by and downloads the app to see more.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/scenario-1.jpg",
+              "alt": "The totem with a question for passers-by and a QR code",
               "preset": "scenario",
               "caption": ""
             }
           },
           {
-            "title": "Dolor sit amet dolor",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "She joins from the app",
+            "body": "A short overview shows what the park can do. Then she goes through the onboarding.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/scenario-2.jpg",
+              "alt": "Three welcome screens of the app",
               "preset": "scenario",
               "caption": ""
             }
           },
           {
-            "title": "Consectetur sit amet",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "She takes the Fitness Age test",
+            "body": "Back at the totem, she taps “Do the test” and completes three exercises. At the end she taps “Get your results” and says she already has the app.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/scenario-3.jpg",
+              "alt": "The Fitness Age start screen on the totem",
               "preset": "scenario",
               "caption": ""
             }
           },
           {
-            "title": "Adipiscing elit dolor",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "She sees her result",
+            "body": "She enters the four-digit code from the totem in the Fitness Age section of the app. Her result appears, and the app suggests a quick routine to get started.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/scenario-4.jpg",
+              "alt": "The code on the totem and the Fitness Age result in the app",
               "preset": "scenario",
               "caption": ""
             }
           },
           {
-            "title": "Eiusmod tempor sit amet",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "No time today",
+            "body": "On another day she could just scan the QR code and take the app home. The welcome screens explain how the park works, so she comes back prepared.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/scenario-5.jpg",
+              "alt": "A welcome screen and the Home of the app",
               "preset": "scenario",
               "caption": ""
             }
           },
           {
-            "title": "Magna aliqua dolor",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "She trains with the phone as a guide",
+            "body": "The phone tells her which machine comes next and how long to rest. If she needs to stop early, she finds a quiet button at the bottom of the screen.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/scenario-6.jpg",
+              "alt": "Workout, rest and feedback screens of the app",
               "preset": "scenario",
               "caption": ""
             }
@@ -73,8 +73,8 @@
       "value": {
         "heading": "Architecture",
         "media": {
-          "image": null,
-          "alt": "",
+          "image": "/images/media/architecture.png",
+          "alt": "Diagram of the system. The totem gives the app a QR code and a four-digit code. The server links totem and app. The equipment has no electronics.",
           "preset": "wide-diagram",
           "caption": ""
         }
@@ -87,22 +87,67 @@
         "panels": [
           {
             "mediaPosition": "right",
-            "title": "Lorem ipsum dolor",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "A camera that reads movement",
+            "body": "One camera above the totem screen follows the joints of the body during the three exercises and turns them into scores for balance, strength and mobility. It works on the skeleton, and no video is saved. Fitness Age is a game, not a medical exam.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/totem-test.jpg",
+              "alt": "Fitness Age test on the totem",
               "preset": "square",
               "caption": ""
             }
           },
           {
             "mediaPosition": "left",
-            "title": "Dolor sit amet",
-            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "title": "A code instead of a login",
+            "body": "The totem stands in a public place, so results stay on the phone. A QR code opens the way to the app, and a four-digit code links the test just taken to the right person.",
             "media": {
-              "image": null,
-              "alt": "",
+              "image": "/images/media/totem-code.jpg",
+              "alt": "The totem shows a QR code and a four-digit code",
+              "preset": "square",
+              "caption": ""
+            }
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "featureSection",
+      "value": {
+        "mediaPosition": "left",
+        "showTags": false,
+        "tags": [],
+        "heading": "A first totem in cardboard",
+        "body": "We built our first low-fi prototype with cardboard around a tablet, and some of our classmates tried it out.",
+        "media": {
+          "image": "/images/media/cardboard-totem.jpg",
+          "alt": "First cardboard totem built around a tablet",
+          "preset": "square",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "discriminant": "testingSection",
+      "value": {
+        "introHeading": "Testing with a possible real user",
+        "introBody": "We focused on the most critical part: the passage from the totem to Fitness Age in the app. We interviewed her about her habits, gave her tasks to do on her own while thinking aloud, and closed with neutral questions.",
+        "caseStudies": [
+          {
+            "title": "She skipped her Fitness Age",
+            "body": "After installing the app she immediately created her account and her routine. Then she was unsure what to do next, and she took the test at the totem only after we reminded her.",
+            "media": {
+              "image": "/images/media/user-test.jpg",
+              "alt": "The tester uses the app on a bench",
+              "preset": "square",
+              "caption": ""
+            }
+          },
+          {
+            "title": "She could not find it on the Home",
+            "body": "The Fitness Age card sits under the routine button, so it reads as secondary.\n\nOur response: after sign-up, the Home will invite people to take the test first, without forcing anyone.",
+            "media": {
+              "image": "/images/media/home-fitness-age.jpg",
+              "alt": "The Home of the app with the Fitness Age card under the routine button",
               "preset": "square",
               "caption": ""
             }
@@ -116,9 +161,9 @@
         "heading": "Demo",
         "media": {
           "image": null,
-          "alt": "",
+          "alt": "Video to add: demo of the full experience",
           "preset": "embed",
-          "caption": ""
+          "caption": "VIDEO TO ADD · Demo of the full experience, from the totem to the workout"
         }
       }
     }

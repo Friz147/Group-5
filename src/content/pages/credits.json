@@ -1,7 +1,7 @@
 {
   "conclusions": {
-    "heading": "Conclusion",
-    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+    "heading": "Conclusions",
+    "body": "ViviAttivo brings together a park, a totem and an app, so that people with little time can start moving and find reasons to come back. Our research showed that the people around us and the time we have decide whether we start and whether we keep going.\n\nThe user test showed us that Fitness Age, the starting point of the system, was too easy to miss. Our next steps are to make it the first invitation after sign-up, build the workout, medal and event pages, make a 1:3 cardboard model of the totem, and test the whole experience again with parents."
   },
   "team": {
     "heading": "The team"
@@ -10,27 +10,9 @@
     "heading": "References",
     "groups": [
       {
-        "groupTitle": "Lorem ipsum",
+        "groupTitle": "To add",
         "citations": [
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-        ]
-      },
-      {
-        "groupTitle": "Dolor sit amet",
-        "citations": [
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
-        ]
-      },
-      {
-        "groupTitle": "Consectetur",
-        "citations": [
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+          "REFERENCES TO ADD · Research sources, equipment catalogue and image credits"
         ]
       }
     ]

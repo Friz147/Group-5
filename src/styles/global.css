@@ -31,6 +31,9 @@
 
   --color-action-primary: var(--color-action-primary-base);
   --color-action-inverse: var(--color-action-inverse-base);
+  /* Hover of buttons on green accent panels: black in both themes (section 7) */
+  --color-action-on-accent-hover: var(--action-on-accent-hover);
+  --color-text-on-accent-hover: var(--text-on-accent-hover);
 
   --color-badge-primary: var(--color-badge-primary-base);
   --color-badge-secondary: var(--color-badge-secondary-base);
@@ -390,4 +393,19 @@
   html[data-theme="dark"] :is(a[href], button, summary) {
     cursor: url("/cursors/circle-link-dark.svg") 16 16, pointer;
   }
+}
+
+/* =========================================================
+   7. BUTTON HOVER ON GREEN PANELS
+   No single Figma token is black in both themes, so each theme points to
+   the semantic token that is.
+   ========================================================= */
+:root {
+  --action-on-accent-hover: var(--color-action-primary-base);
+  --text-on-accent-hover: var(--color-text-inverse-foreground);
+}
+
+[data-theme="dark"] {
+  --action-on-accent-hover: var(--color-action-inverse-base);
+  --text-on-accent-hover: var(--color-text-primary-foreground);
 }

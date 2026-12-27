@@ -367,3 +367,27 @@
     );
   }
 }
+
+/* =========================================================
+   6. CUSTOM CURSOR (green circle · mouse only)
+   Files in public/cursors use the accent green of each theme, with a
+   contrasting outline so the circle stays visible on green surfaces.
+   Links and buttons get a larger ring. Touch devices are unaffected.
+   ========================================================= */
+@media (hover: hover) and (pointer: fine) {
+  html {
+    cursor: url("/cursors/circle-light.svg") 12 12, auto;
+  }
+
+  html :is(a[href], button, summary) {
+    cursor: url("/cursors/circle-link-light.svg") 16 16, pointer;
+  }
+
+  html[data-theme="dark"] {
+    cursor: url("/cursors/circle-dark.svg") 12 12, auto;
+  }
+
+  html[data-theme="dark"] :is(a[href], button, summary) {
+    cursor: url("/cursors/circle-link-dark.svg") 16 16, pointer;
+  }
+}

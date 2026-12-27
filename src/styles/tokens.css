@@ -80,7 +80,7 @@
   --type-tracking-neg1-cta-titles: -1px; /** Source value. Apply its semantic alias to designs. */
   --type-tracking-neg0p6-secondary-section-titles: -0.6px; /** Source value. Apply its semantic alias to designs. */
   --type-tracking-neg0p9-featured-section-titles: -0.9px; /** Source value. Apply its semantic alias to designs. */
-  --color-slate-050-base: #F1F3F9; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-050-base: #F1F6F4; /** Source value. Apply its semantic alias to designs. */
   --color-slate-850-base: #1F2937; /** Source value. Apply its semantic alias to designs. */
   --color-slate-700-base: #334155; /** Source value. Apply its semantic alias to designs. */
   --color-slate-800-base: #1E293B; /** Source value. Apply its semantic alias to designs. */
@@ -88,31 +88,31 @@
   --color-slate-500-base: #64748B; /** Source value. Apply its semantic alias to designs. */
   --color-neutral-000-base: #FFFFFF; /** Source value. Apply its semantic alias to designs. */
   --color-neutral-1000-base: #000000; /** Source value. Apply its semantic alias to designs. */
-  --color-indigo-600-base: #4F46E5; /** Source value. Apply its semantic alias to designs. */
-  --color-indigo-300-base: #A5B4FC; /** Source value. Apply its semantic alias to designs. */
-  --color-indigo-100-base: #E0E7FF; /** Source value. Apply its semantic alias to designs. */
-  --color-indigo-050-base: #EEF2FF; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-600-base: #0E7C5A; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-300-base: #8FD0B8; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-100-base: #DCEFE7; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-050-base: #EDF7F3; /** Source value. Apply its semantic alias to designs. */
   --color-blue-gray-400-base: #9AA7C9; /** Source value. Apply its semantic alias to designs. */
   --color-blue-gray-800-base: #39486C; /** Source value. Apply its semantic alias to designs. */
   --color-blue-gray-700-base: #4B5D83; /** Source value. Apply its semantic alias to designs. */
-  --color-blue-gray-050-base: #F1F3FA; /** Source value. Apply its semantic alias to designs. */
-  --color-blue-gray-100-base: #EDEEF6; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-050-base: #F1F7F4; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-100-base: #EAF3EF; /** Source value. Apply its semantic alias to designs. */
   --color-blue-gray-200-base: #DBE2F0; /** Source value. Apply its semantic alias to designs. */
-  --color-palette-01-dark: #7873E0; /** Supplied dark palette #7873E0 · positions 1, 7, 18. Semantic colors reference this value in Dark mode. */
-  --color-palette-02-dark: #23293A; /** Supplied dark palette #23293A · positions 2, 22. Semantic colors reference this value in Dark mode. */
-  --color-palette-03-dark: #B0BCF6; /** Supplied dark palette #B0BCF6 · positions 3, 19. Semantic colors reference this value in Dark mode. */
+  --color-palette-01-dark: #3DB489; /** Supplied dark palette #7873E0 · positions 1, 7, 18. Semantic colors reference this value in Dark mode. */
+  --color-palette-02-dark: #1C2723; /** Supplied dark palette #23293A · positions 2, 22. Semantic colors reference this value in Dark mode. */
+  --color-palette-03-dark: #1F5E48; /** Supplied dark palette #B0BCF6 · positions 3, 19. Semantic colors reference this value in Dark mode. */
   --color-palette-04-dark: #1A1A1A; /** Supplied dark palette #1A1A1A · positions 4. Semantic colors reference this value in Dark mode. */
   --color-palette-05-dark: #202B35; /** Supplied dark palette #202B35 · positions 5. Semantic colors reference this value in Dark mode. */
-  --color-palette-06-dark: #23293B; /** Supplied dark palette #23293B · positions 6, 11, 23. Semantic colors reference this value in Dark mode. */
+  --color-palette-06-dark: #1E2B26; /** Supplied dark palette #23293B · positions 6, 11, 23. Semantic colors reference this value in Dark mode. */
   --color-palette-08-dark: #C1CCDC; /** Supplied dark palette #C1CCDC · positions 8. Semantic colors reference this value in Dark mode. */
   --color-palette-09-dark: #B1BCCC; /** Supplied dark palette #B1BCCC · positions 9, 13. Semantic colors reference this value in Dark mode. */
   --color-palette-10-dark: #919CAB; /** Supplied dark palette #919CAB · positions 10. Semantic colors reference this value in Dark mode. */
   --color-palette-12-dark: #EBEBEB; /** Supplied dark palette #EBEBEB · positions 12, 17, 24. Semantic colors reference this value in Dark mode. */
   --color-palette-14-dark: #C3CDDA; /** Supplied dark palette #C3CDDA · positions 14. Semantic colors reference this value in Dark mode. */
   --color-palette-15-dark: #ADB6CE; /** Supplied dark palette #ADB6CE · positions 15. Semantic colors reference this value in Dark mode. */
-  --color-palette-16-dark: #242C3C; /** Supplied dark palette #242C3C · positions 16. Semantic colors reference this value in Dark mode. */
-  --color-palette-20-dark: #25283E; /** Supplied dark palette #25283E · positions 20. Semantic colors reference this value in Dark mode. */
-  --color-palette-21-dark: #24293B; /** Supplied dark palette #24293B · positions 21. Semantic colors reference this value in Dark mode. */
+  --color-palette-16-dark: #26352F; /** Supplied dark palette #242C3C · positions 16. Semantic colors reference this value in Dark mode. */
+  --color-palette-20-dark: #20302A; /** Supplied dark palette #25283E · positions 20. Semantic colors reference this value in Dark mode. */
+  --color-palette-21-dark: #1E2B26; /** Supplied dark palette #24293B · positions 21. Semantic colors reference this value in Dark mode. */
   --inset-page-gutter-20-40: 40px; /** 360 px → 20 px; 1512 px → 40 px. Fluid handoff: clamp(20px, 13.7500px + 1.7361vw, 40px). Figma modes preview the endpoints. */
   --inset-navigation-8-20: 20px; /** 360 px → 8 px; 1512 px → 20 px. Fluid handoff: clamp(8px, 4.2500px + 1.0417vw, 20px). Figma modes preview the endpoints. */
   --inset-section-36-96: 96px; /** 360 px → 36 px; 1512 px → 96 px. Fluid handoff: clamp(36px, 17.2500px + 5.2083vw, 96px). Figma modes preview the endpoints. */
@@ -413,7 +413,7 @@
  */
 
 [data-theme="dark"] {
-  --color-slate-050-base: #F1F3F9; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-050-base: #F1F6F4; /** Source value. Apply its semantic alias to designs. */
   --color-slate-850-base: #1F2937; /** Source value. Apply its semantic alias to designs. */
   --color-slate-700-base: #334155; /** Source value. Apply its semantic alias to designs. */
   --color-slate-800-base: #1E293B; /** Source value. Apply its semantic alias to designs. */
@@ -421,31 +421,31 @@
   --color-slate-500-base: #64748B; /** Source value. Apply its semantic alias to designs. */
   --color-neutral-000-base: #FFFFFF; /** Source value. Apply its semantic alias to designs. */
   --color-neutral-1000-base: #000000; /** Source value. Apply its semantic alias to designs. */
-  --color-indigo-600-base: #4F46E5; /** Source value. Apply its semantic alias to designs. */
-  --color-indigo-300-base: #A5B4FC; /** Source value. Apply its semantic alias to designs. */
-  --color-indigo-100-base: #E0E7FF; /** Source value. Apply its semantic alias to designs. */
-  --color-indigo-050-base: #EEF2FF; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-600-base: #0E7C5A; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-300-base: #8FD0B8; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-100-base: #DCEFE7; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-050-base: #EDF7F3; /** Source value. Apply its semantic alias to designs. */
   --color-blue-gray-400-base: #9AA7C9; /** Source value. Apply its semantic alias to designs. */
   --color-blue-gray-800-base: #39486C; /** Source value. Apply its semantic alias to designs. */
   --color-blue-gray-700-base: #4B5D83; /** Source value. Apply its semantic alias to designs. */
-  --color-blue-gray-050-base: #F1F3FA; /** Source value. Apply its semantic alias to designs. */
-  --color-blue-gray-100-base: #EDEEF6; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-050-base: #F1F7F4; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-100-base: #EAF3EF; /** Source value. Apply its semantic alias to designs. */
   --color-blue-gray-200-base: #DBE2F0; /** Source value. Apply its semantic alias to designs. */
-  --color-palette-01-dark: #7873E0; /** Supplied dark palette #7873E0 · positions 1, 7, 18. Semantic colors reference this value in Dark mode. */
-  --color-palette-02-dark: #23293A; /** Supplied dark palette #23293A · positions 2, 22. Semantic colors reference this value in Dark mode. */
-  --color-palette-03-dark: #B0BCF6; /** Supplied dark palette #B0BCF6 · positions 3, 19. Semantic colors reference this value in Dark mode. */
+  --color-palette-01-dark: #3DB489; /** Supplied dark palette #7873E0 · positions 1, 7, 18. Semantic colors reference this value in Dark mode. */
+  --color-palette-02-dark: #1C2723; /** Supplied dark palette #23293A · positions 2, 22. Semantic colors reference this value in Dark mode. */
+  --color-palette-03-dark: #1F5E48; /** Supplied dark palette #B0BCF6 · positions 3, 19. Semantic colors reference this value in Dark mode. */
   --color-palette-04-dark: #1A1A1A; /** Supplied dark palette #1A1A1A · positions 4. Semantic colors reference this value in Dark mode. */
   --color-palette-05-dark: #202B35; /** Supplied dark palette #202B35 · positions 5. Semantic colors reference this value in Dark mode. */
-  --color-palette-06-dark: #23293B; /** Supplied dark palette #23293B · positions 6, 11, 23. Semantic colors reference this value in Dark mode. */
+  --color-palette-06-dark: #1E2B26; /** Supplied dark palette #23293B · positions 6, 11, 23. Semantic colors reference this value in Dark mode. */
   --color-palette-08-dark: #C1CCDC; /** Supplied dark palette #C1CCDC · positions 8. Semantic colors reference this value in Dark mode. */
   --color-palette-09-dark: #B1BCCC; /** Supplied dark palette #B1BCCC · positions 9, 13. Semantic colors reference this value in Dark mode. */
   --color-palette-10-dark: #919CAB; /** Supplied dark palette #919CAB · positions 10. Semantic colors reference this value in Dark mode. */
   --color-palette-12-dark: #EBEBEB; /** Supplied dark palette #EBEBEB · positions 12, 17, 24. Semantic colors reference this value in Dark mode. */
   --color-palette-14-dark: #C3CDDA; /** Supplied dark palette #C3CDDA · positions 14. Semantic colors reference this value in Dark mode. */
   --color-palette-15-dark: #ADB6CE; /** Supplied dark palette #ADB6CE · positions 15. Semantic colors reference this value in Dark mode. */
-  --color-palette-16-dark: #242C3C; /** Supplied dark palette #242C3C · positions 16. Semantic colors reference this value in Dark mode. */
-  --color-palette-20-dark: #25283E; /** Supplied dark palette #25283E · positions 20. Semantic colors reference this value in Dark mode. */
-  --color-palette-21-dark: #24293B; /** Supplied dark palette #24293B · positions 21. Semantic colors reference this value in Dark mode. */
+  --color-palette-16-dark: #26352F; /** Supplied dark palette #242C3C · positions 16. Semantic colors reference this value in Dark mode. */
+  --color-palette-20-dark: #20302A; /** Supplied dark palette #25283E · positions 20. Semantic colors reference this value in Dark mode. */
+  --color-palette-21-dark: #1E2B26; /** Supplied dark palette #24293B · positions 21. Semantic colors reference this value in Dark mode. */
   --color-surface-canvas-base: var(--color-palette-02-dark); /** Use for surface canvas. */
   --color-surface-primary-base: var(--color-palette-04-dark); /** Use for surface primary. */
   --color-surface-tinted-base: var(--color-palette-06-dark); /** Use for surface tinted. */

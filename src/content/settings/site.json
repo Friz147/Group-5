@@ -4,15 +4,18 @@
   "people": [
     {
       "name": "Jony Ayjari Escriba",
-      "email": "email@to.add"
+      "email": "jonyayjari@gmail.com",
+      "portrait": "/images/team/jony-ayjari-escriba.jpg"
     },
     {
       "name": "Maria Benzoni",
-      "email": "email@to.add"
+      "email": "mariabenzoni@gmail.com",
+      "portrait": "/images/team/maria-benzoni.jpg"
     },
     {
       "name": "Frida Tutone",
-      "email": "email@to.add"
+      "email": "fridatutone@gmail.com",
+      "portrait": "/images/team/frida-tutone.jpg"
     }
   ]
 }

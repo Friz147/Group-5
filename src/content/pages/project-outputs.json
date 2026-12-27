@@ -3,17 +3,17 @@
     {
       "discriminant": "postersSection",
       "value": {
-        "heading": "Posters",
+        "heading": "Testing posters",
         "posters": [
           {
-            "title": "Poster 1",
-            "caption": "TO ADD",
-            "image": null
+            "title": "Park map",
+            "caption": "The board where families placed the games and equipment they liked",
+            "image": "/images/posters/testing-poster-1.jpg"
           },
           {
-            "title": "Poster 2",
-            "caption": "TO ADD",
-            "image": null
+            "title": "Crea il tuo Parco (Create your park)",
+            "caption": "The rules of the activity for children and parents",
+            "image": "/images/posters/testing-poster-2.jpg"
           }
         ]
       }
@@ -28,6 +28,16 @@
           "preset": "presentation",
           "caption": ""
         }
+      }
+    },
+    {
+      "discriminant": "compactCta",
+      "value": {
+        "heading": "See the full presentation",
+        "showBody": false,
+        "body": "",
+        "buttonLabel": "Open in Figma",
+        "buttonHref": "https://www.figma.com/deck/ox87STK5rfsBPyK3hwVjGk/presentazione-finale"
       }
     },
     {
